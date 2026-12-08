@@ -1,0 +1,29 @@
+The customer wants to sign today. Eighteen percent off needs Sales. Sixty day terms need Deal Desk. And Finance has to see the total.
+
+Before you send anything, you can see the whole route. Sales and Deal Desk review together. Finance comes after both.
+
+Add the reason once, and every approver sees it.
+
+Smart Approval looks for an earlier yes to reuse. There isn't one yet, so everyone reviews.
+
+Both requests go out at once. Nobody waits for anyone. Finance stays closed until both are in.
+
+Sales approves the discount.
+
+Finance still waits. Deal Desk hasn't answered yet, and the quote can't skip it.
+
+Then Deal Desk signs off on the terms. That second yes is what opens Finance, with both reviews already on record.
+
+Finance signs off, and the quote is approved.
+
+Then the customer comes back and asks for fifteen percent instead.
+
+The quote changed, so the old approvals stop counting.
+
+Does everyone have to start over?
+
+Sales already said yes to eighteen. Fifteen is a smaller discount, so Smart Approval reuses that decision.
+
+Deal Desk and Finance still review their own part.
+
+Sales carries forward. Deal Desk is back in the queue, and Finance waits behind it. Everyone can see why.

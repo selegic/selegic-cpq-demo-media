@@ -1,0 +1,31 @@
+Five laptops for the render team. The top graphics card, loads of memory. It's easy to say on a call.
+
+What you don't know is whether it can actually be built.
+
+That answer lives in a spreadsheet, or in one colleague's head. Get it wrong, and operations sends it back two days later.
+
+Start with three laptops. The top graphics card is greyed out. It needs five or more.
+
+Make it five, and it's yours.
+
+Now the cooling pad. Tick one, and render drops out.
+
+Make it six, and render's back, and office goes instead. Even the extras count.
+
+Pick the workload. Render. Memory below sixty-four drops out.
+
+Pick sixty-four.
+
+Start with the memory instead, and the workload narrows the other way. Start anywhere you like.
+
+Five units, and support is standard. The other tiers are out.
+
+Then the customer says, make it twelve.
+
+Standard doesn't cover twelve, and it tells you so.
+
+Save waits, and the fix is one click.
+
+Every build on this quote is one that can be built. No spreadsheet. No callback.
+
+The customer gets an answer on the call, and operations gets a quote they can ship. The dependency matrix guide is on docs dot selegic dot com.

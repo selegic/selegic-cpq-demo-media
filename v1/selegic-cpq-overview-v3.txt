@@ -1,0 +1,47 @@
+An enterprise quote rarely stands still. The buyer changes the product mix, finance asks how the price was calculated, and the rep still has a deadline.
+
+Selegic C P Q brings configuration, pricing and quoting together in Salesforce. Here is the deal. Brightline Studios needs forty editing stations, one pilot bundle, and a quote by Friday.
+
+The rep already has a laptop shortlist pinned to the catalog home. Open Favorites and those saved products are ready to compare.
+
+The folder keeps the models, codes, and quantities together, ready for the next quote.
+
+Brightline wants to compare the Solaris lineup. Open Solaris Laptops to see what the catalog makes available for this quote.
+
+Filter by product family to narrow the list to laptops.
+
+Once the buyer names a model, search jumps straight to NovaFlex and its product code.
+
+For the pilot, open the NovaFlex bundle. The configuration screen brings the model and its options together, so the rep can see what belongs in the kit.
+
+The buyer asks what goes into the kit. The bill of materials lets the rep add an included setup kit and see it under that quote line.
+
+Then the buyer changes the brief. “Make it forty-one monitors. We’ll keep one spare.” The rep updates the quantity right in the grid.
+
+Finance wants a concession on both hardware lines. Select the two lines, enter one discount in Mass Update, and apply it to that selection.
+
+Both discounts are visible on the draft.
+
+When a buyer remembers the dock, Quick Add finds it in the cart by name or product code.
+
+As the quote grows, Group By puts related lines together for review.
+
+Column configuration brings the fields finance needs into the same view.
+
+Finance asks where the laptop price came from. Hover Net Unit Price. The saved quote discount is right there.
+
+Hover Net Total Price to see how quantity turns that unit price into the line total.
+
+Open the full explanation when that number raises a follow-up.
+
+Now the buyer asks when coverage would start. The rep previews four quarters on the twelve-month term.
+
+On a recurring coverage quote, set the period length and generate the schedule.
+
+A ramp lets the rep change quantities by period, so coverage can grow as more editors come online.
+
+Operations manages the catalog, pricing rules, and the seller’s workspace in CPQ Admin.
+
+When the manager asks for a handoff, Quote Assistant can pull the live products, discount, and total from the same quote.
+
+From the first product choice to the final price review, the team can follow the whole deal in Salesforce. That’s Selegic C P Q.

@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:00.467 --> 00:00:04.666
+An enterprise quote rarely stands still. The
+buyer changes the product mix,
+
+00:00:04.666 --> 00:00:08.865
+finance asks how the price was calculated, and
+the rep still has
+
+00:00:08.865 --> 00:00:09.564
+a deadline.
+
+00:00:09.867 --> 00:00:14.923
+Selegic C P Q brings configuration, pricing
+and quoting together in Salesforce.
+
+00:00:14.923 --> 00:00:19.979
+Here is the deal. Brightline Studios needs
+forty editing stations, one pilot
+
+00:00:19.979 --> 00:00:22.507
+bundle, and a quote by Friday.
+
+00:00:22.967 --> 00:00:27.061
+The rep already has a laptop shortlist pinned
+to the catalog home.
+
+00:00:27.061 --> 00:00:30.473
+Open Favorites and those saved products are
+ready to compare.
+
+00:00:31.033 --> 00:00:34.861
+The folder keeps the models, codes, and
+quantities together, ready for the
+
+00:00:34.861 --> 00:00:35.499
+next quote.
+
+00:00:36.067 --> 00:00:40.728
+Brightline wants to compare the Solaris
+lineup. Open Solaris Laptops to see
+
+00:00:40.728 --> 00:00:43.836
+what the catalog makes available for this
+quote.
+
+00:00:44.433 --> 00:00:47.853
+Filter by product family to narrow the list to
+laptops.
+
+00:00:48.500 --> 00:00:52.275
+Once the buyer names a model, search jumps
+straight to NovaFlex and
+
+00:00:52.275 --> 00:00:53.219
+its product code.
+
+00:00:53.800 --> 00:00:57.849
+For the pilot, open the NovaFlex bundle. The
+configuration screen brings the
+
+00:00:57.849 --> 00:01:01.897
+model and its options together, so the rep can
+see what belongs
+
+00:01:01.897 --> 00:01:02.910
+in the kit.
+
+00:01:03.500 --> 00:01:07.064
+The buyer asks what goes into the kit. The
+bill of materials
+
+00:01:07.064 --> 00:01:10.628
+lets the rep add an included setup kit and see
+it under
+
+00:01:10.628 --> 00:01:11.519
+that quote line.
+
+00:01:12.067 --> 00:01:16.138
+Then the buyer changes the brief. “Make it
+forty-one monitors. We’ll keep
+
+00:01:16.138 --> 00:01:19.871
+one spare.” The rep updates the quantity right
+in the grid.
+
+00:01:20.533 --> 00:01:24.862
+Finance wants a concession on both hardware
+lines. Select the two lines,
+
+00:01:24.862 --> 00:01:29.191
+enter one discount in Mass Update, and apply
+it to that selection.
+
+00:01:29.600 --> 00:01:31.648
+Both discounts are visible on the draft.
+
+00:01:32.200 --> 00:01:35.358
+When a buyer remembers the dock, Quick Add
+finds it in the
+
+00:01:35.358 --> 00:01:36.938
+cart by name or product code.
+
+00:01:37.133 --> 00:01:41.134
+As the quote grows, Group By puts related
+lines together for review.
+
+00:01:41.700 --> 00:01:46.121
+Column configuration brings the fields finance
+needs into the same view.
+
+00:01:46.600 --> 00:01:50.827
+Finance asks where the laptop price came from.
+Hover Net Unit Price.
+
+00:01:50.827 --> 00:01:53.293
+The saved quote discount is right there.
+
+00:01:53.833 --> 00:01:57.638
+Hover Net Total Price to see how quantity
+turns that unit price
+
+00:01:57.638 --> 00:01:58.906
+into the line total.
+
+00:01:59.333 --> 00:02:02.776
+Open the full explanation when that number
+raises a follow-up.
+
+00:02:03.300 --> 00:02:07.321
+Now the buyer asks when coverage would start.
+The rep previews four
+
+00:02:07.321 --> 00:02:08.997
+quarters on the twelve-month term.
+
+00:02:09.500 --> 00:02:13.420
+On a recurring coverage quote, set the period
+length and generate the
+
+00:02:13.420 --> 00:02:13.746
+schedule.
+
+00:02:14.200 --> 00:02:18.153
+A ramp lets the rep change quantities by
+period, so coverage can
+
+00:02:18.153 --> 00:02:20.129
+grow as more editors come online.
+
+00:02:20.333 --> 00:02:25.890
+Operations manages the catalog, pricing rules,
+and the seller’s workspace in CPQ
+
+00:02:25.890 --> 00:02:26.353
+Admin.
+
+00:02:26.933 --> 00:02:30.808
+When the manager asks for a handoff, Quote
+Assistant can pull the
+
+00:02:30.808 --> 00:02:33.715
+live products, discount, and total from the
+same quote.
+
+00:02:34.267 --> 00:02:38.176
+From the first product choice to the final
+price review, the team
+
+00:02:38.176 --> 00:02:42.086
+can follow the whole deal in Salesforce.
+That’s Selegic C P Q.

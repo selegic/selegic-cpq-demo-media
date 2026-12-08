@@ -1,0 +1,41 @@
+The customer wants the same laptop. Then in carbon. Then with a better keyboard. Then Windows Pro.
+
+Every change is another line in the price sheet. And you are the one scrolling it, while they wait. Chassis, keyboard, operating system. That is forty-five builds, in two quantity bands.
+
+Here, you just change the build.
+
+Carbon fibre. Fourteen seventy.
+
+A mechanical keyboard. Fifteen twenty.
+
+Blue. Same price. Colour is free, and the matrix only prices what costs money.
+
+Pro for Workstations. Sixteen forty.
+
+Now a build nobody priced. It comes back at list: twenty-five hundred. A gap you can see, not a mistake you find later.
+
+Back to the build we had. Pro for Workstations, sixteen forty again, exactly where it was.
+
+Thirty of them. Another quantity band, and the unit price steps down. Forty-seven thousand, two hundred and fifty.
+
+And the line says where the number came from: the matrix, not the list.
+
+Behind it, one table, in CPQ Admin.
+
+Every price matrix, and what it matches on. This one: chassis, keyboard, operating system, quantity.
+
+One row for every build and every quantity band. Ninety of them.
+
+Pick the build, and there are its two rows.
+
+One to twenty-five, and twenty-five up. Each row has its price, a priority, and dates, so next quarter's price can wait here until it's due.
+
+Aluminium goes up this quarter.
+
+Finance changes one cell. It stays yellow until it's saved.
+
+Back on the quote. Open the build, and calculate.
+
+Thirteen ninety, on this quote and every other. The change lands once.
+
+One table. Every build. The pricing guide is on docs dot selegic dot com.
